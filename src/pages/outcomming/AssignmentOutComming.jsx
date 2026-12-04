@@ -49,7 +49,10 @@ const AssignmentOutComming = Form.create()(
                 }) 
             }
 
-            return boxesShow + ' de ' + boxes + ' cajas asignadas'
+            return formatMessage(
+                { id: 'outComming.label.products-assignment-outcomming' },
+                { assigned: boxesShow, required: boxes }
+            );
         }
         render() {
             let { dataOutcommingsByEntry, boxesRequired, assignedBox, currentOutcomming, setVisibleBuy, visibleBuy, onCloseVisibleBuy } = this.props;
